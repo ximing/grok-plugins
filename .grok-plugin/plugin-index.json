@@ -30,7 +30,7 @@
       }
     },
     "inwit": {
-      "sha": "03929564821da44e3d2330c92bbd516c7cb9c2f2",
+      "sha": "ad2046cf4b15a5a5e9e186f7d60075980c47c585",
       "version": "0.1.3",
       "components": {
         "skills": [
@@ -74,7 +74,7 @@
       }
     },
     "vital": {
-      "sha": "6a115ff706059717232ad644e54ec5eb4f46fd7d",
+      "sha": "bc01fcb853c4030b3fbf33d0636dbf1f9e349f97",
       "version": "0.1.0",
       "components": {
         "skills": [
