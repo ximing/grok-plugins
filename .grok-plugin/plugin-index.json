@@ -54,7 +54,7 @@
       }
     },
     "rab": {
-      "sha": "375f2a92ce6ef4a489f3d0867bd4720eed59e5fe",
+      "sha": "e78bd3e2ac079c472374eceea513016186d14a85",
       "version": "9.0.0",
       "components": {
         "skills": [
@@ -74,7 +74,7 @@
       }
     },
     "vital": {
-      "sha": "beeb7dbe2999023628b69f558873a2f212367274",
+      "sha": "fbac8ebe705b5b378276162b8e6a3f9fd6682208",
       "version": "0.1.0",
       "components": {
         "skills": [
