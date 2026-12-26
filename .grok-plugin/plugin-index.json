@@ -42,7 +42,7 @@
       }
     },
     "moment": {
-      "sha": "a8e659ab490863e944610ef9483dfad10a2d3371",
+      "sha": "4c4451ab75bb299c514927a9d95e53587253a8f8",
       "version": "0.1.0",
       "components": {
         "skills": [
@@ -74,7 +74,7 @@
       }
     },
     "vital": {
-      "sha": "89fe029201767549617e4dc175be23b4ddf0db76",
+      "sha": "293925baa22629b19ae6c9e69d5f15f5ba60d425",
       "version": "0.1.0",
       "components": {
         "skills": [
