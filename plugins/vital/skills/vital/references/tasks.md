@@ -208,6 +208,7 @@ Path params:
 
 Request body (`patchTaskInputSchema`):
 
+- `expectedUpdatedAt`: string iso datetime (optional)
 - `title`: string 1–500 (optional)
 - `listId`: uuid (optional)
 - `outcomeId`: uuid (optional, nullable)
@@ -338,7 +339,8 @@ Sync Device Calendar
 
 Request body (`deviceCalendarSyncSchema`):
 
-- `source`: "mac" | "ios" | "android"
+- `source`: "mac" | "ios" | "android" | "harmony"
+- `installationId`: uuid (optional)
 - `windowStart`: string
 - `windowEnd`: string
 - `events`: { key: string 3–200; title: string 1–500; start: string; end: string (optional) | null; allDay: boolean }[]
