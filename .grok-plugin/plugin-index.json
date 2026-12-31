@@ -2,7 +2,7 @@
   "version": 1,
   "plugins": {
     "agent-recall": {
-      "sha": "695e42d878a415e616e2802bcaea1998973acadb",
+      "sha": "5898287ba47dffbab9a8005993b70ff06d2b181b",
       "version": "0.1.0",
       "components": {
         "skills": [
@@ -14,7 +14,7 @@
       }
     },
     "csi": {
-      "sha": "4e52d8836f876c295a08f6e7f7982a4401dd7245",
+      "sha": "b01df36adf7ff57be50228ec350a19c0c724e512",
       "version": "0.9.0",
       "components": {
         "skills": [
@@ -30,7 +30,7 @@
       }
     },
     "inwit": {
-      "sha": "1d2600f702c1553ab64ff05b81e239fd931e9e1b",
+      "sha": "5a0eca271ab5bcedcecbe0af7fc3196289ca28f4",
       "version": "0.1.3",
       "components": {
         "skills": [
@@ -42,7 +42,7 @@
       }
     },
     "moment": {
-      "sha": "52b73d8fcf34cf3e650d8ff280d27c7b46241040",
+      "sha": "0420b0dea1ca07a7d42b76990effe22f2edb1609",
       "version": "0.1.0",
       "components": {
         "skills": [
@@ -54,7 +54,7 @@
       }
     },
     "rab": {
-      "sha": "e78bd3e2ac079c472374eceea513016186d14a85",
+      "sha": "d3091c6d70c1138df815ed99cf4f85306acd12dc",
       "version": "9.0.0",
       "components": {
         "skills": [
@@ -74,7 +74,7 @@
       }
     },
     "vital": {
-      "sha": "8f329df95ca68e5fade1f4c4654435a20c975b48",
+      "sha": "a27a443d3d3c48dc75e3fa588d3c35a62d851520",
       "version": "0.1.0",
       "components": {
         "skills": [
