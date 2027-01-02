@@ -2,7 +2,7 @@
   "version": 1,
   "plugins": {
     "agent-recall": {
-      "sha": "5898287ba47dffbab9a8005993b70ff06d2b181b",
+      "sha": "67418e2c5dd248023ef4a062355b7b19ab694a53",
       "version": "0.1.0",
       "components": {
         "skills": [
